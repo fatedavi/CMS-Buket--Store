@@ -281,12 +281,10 @@
                                         </div>
                                         <input type="file" x-ref="imageInput" name="image" accept="image/*" class="hidden" @change="handleImageUpload">
                                     </div>
-                                    @if($category->image)
                                     <label class="flex items-center gap-2 mt-2" x-show="isEditing && form.currentImageUrl">
                                         <input type="checkbox" name="remove_image" value="1" class="rounded border-sand text-terracotta focus:ring-terracotta">
                                         <span class="text-xs text-terracotta">Hapus gambar saat ini</span>
                                     </label>
-                                    @endif
                                     @error('image')<p class="text-terracotta text-xs mt-1">{{ $message }}</p>@enderror
                                 </div>
 
